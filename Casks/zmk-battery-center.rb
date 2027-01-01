@@ -1,13 +1,13 @@
 cask "zmk-battery-center" do
-  version "0.14.0"
+  version "0.15.0"
 
   on_arm do
-    sha256 "50bb2f9cc0b6ea3174cfa7acd366d30d6cc41c5a1f89f189d50eb932e44d9fed"
+    sha256 "3611423b5a04070287001eb707f5d8c391d0beecd7ca2f9d4307d942884bc1b5"
     url "https://github.com/kot149/zmk-battery-center/releases/download/v#{version}/zmk-battery-center_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "2fddbc930fa3ebcc100ba9c418b34d72adec0b4445d18dbca1c603a67517e752"
+    sha256 "1733255666c179366dae8802d27da701287662e8a5463076e2d2e4c45202e465"
     url "https://github.com/kot149/zmk-battery-center/releases/download/v#{version}/zmk-battery-center_#{version}_x64.dmg"
   end
 
